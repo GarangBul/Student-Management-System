@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>University of Juba - Main Menu</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f5f9;
+}
+
+/* Header */
+
+header{
+    background:#003366;
+    color:white;
+    padding:20px 40px;
+}
+
+header h1{
+    font-size:30px;
+}
+
+header h2{
+    font-size:18px;
+    font-weight:normal;
+}
+
+/* Welcome */
+
+.welcome{
+    font-size:24px;
+    color:#003366;
+    font-weight:bold;
+    margin:30px 40px;
+}
+
+/* Left Menu */
+
+.sidebar{
+    width:320px;
+    margin-left:40px;
+}
+
+.sidebar h3{
+    margin-bottom:20px;
+    color:#003366;
+}
+
+.sidebar button{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+    background:#003366;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sidebar button:hover{
+    background:#0059b3;
+}
+
+/* Logout */
+
+.logout{
+    background:#c62828 !important;
+    margin-top:35px;
+}
+
+.logout:hover{
+    background:#8e0000 !important;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>UNIVERSITY OF JUBA (UoJ)</h1>
+<h2>Student Information Management System</h2>
+
+</header>
+
+<p class="welcome" id="welcome">
+Welcome,____________________
+</p>
+
+<div class="sidebar">
+
+<h3>MAIN MENU</h3>
+
+<button onclick="window.location.href='profile.html'">
+👤 My Profile
+</button>
+
+<button onclick="window.location.href='results.html'">
+📊 My Results
+</button>
+
+<button onclick="window.location.href='courses.html'">
+📚 My Courses
+</button>
+
+<button onclick="window.location.href='exam_schedule.html'">
+📝 View Exam Schedule
+</button>
+
+<button onclick="window.location.href='status.html'">
+🎓 My Status
+</button>
+
+<button onclick="window.location.href='announcements.html'">
+📢 Announcements
+</button>
+
+<button class="logout" onclick="window.location.href='login.html'">
+🚪 Log Out
+</button>
+
+</div>
+
+<script>
+
+/* Reads the student's name from the login page */
+
+let studentName = localStorage.getItem("studentName");
+
+if(studentName){
+    document.getElementById("welcome").innerHTML =
+    "Welcome, " + studentName;
+}
+
+</script>
+
+</body>
+</html>
